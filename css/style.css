@@ -180,7 +180,7 @@ a:focus {
 }
 
 .conteudo-principal {
-    padding: 2rem 0 4rem;
+    padding: 2rem 4% 4rem;
 }
 .destaque {
     background: linear-gradient(160deg, #0d2035 0%, #0a1929 100%);
@@ -1029,14 +1029,21 @@ address a {
     .info-cards { grid-template-columns: 1fr; }
     .canal-cards { grid-template-columns: 1fr; }
     .perfil-painel { flex-direction: column; }
-    .cabecalho .container { flex-wrap: wrap; }
+    .cabecalho .container {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 0 1rem;
+    }
+    .logo-container { flex-shrink: 1; }
     .menu { flex-wrap: wrap; }
 }
 
 @media (max-width: 480px) {
     .hero-h1 { font-size: 1.5rem; }
     .hero-conteudo { padding: 7rem 4% 3rem; }
-    .nome-empresa a { font-size: 1rem; }
+    .nome-empresa a { font-size: 0.95rem; }
+    .slogan { font-size: 0.8rem; }
+    .logo-container img { width: 52px; }
     .menu a { padding: 0.3rem 0.55rem; font-size: 0.85rem; }
     .destaque-btns { flex-direction: column; }
     .btn-primario, .btn-secundario { text-align: center; }
