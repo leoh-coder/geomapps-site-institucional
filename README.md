@@ -21,7 +21,7 @@ Este projeto foi desenvolvido para uma empresa de mapeamento e regularização f
 - Navegação entre páginas institucionais
 - Seções de apresentação da empresa e serviços
 - Página de contatos com telefone, e-mail e endereço
-- Formulário com validação básica e modal de feedback
+- Formulário com validação básica e modal de feedback (o site é estático, então o formulário só valida os campos e não envia a mensagem)
 - Botão flutuante de acesso rápido para contato
 
 ## Como Executar Localmente
