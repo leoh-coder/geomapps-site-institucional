@@ -91,7 +91,7 @@ a:focus {
 .slogan {
     margin-top: 0.2rem;
     font-size: 0.85rem;
-    color: rgba(255,255,255,0.5);
+    color: rgba(255,255,255,0.6);
     font-style: italic;
 }
 
@@ -127,7 +127,7 @@ a:focus {
 .menu a[aria-current="page"] {
     background-color: #3dbfa0;
     border-color: #3dbfa0;
-    color: #ffffff;
+    color: #0a1929;
     font-weight: 600;
 }
 .hero-wrapper {
@@ -232,7 +232,7 @@ a:focus {
 }
 
 .destaque p {
-    color: rgba(255,255,255,0.5);
+    color: rgba(255,255,255,0.6);
     font-size: 1rem;
     max-width: 560px;
     line-height: 1.7;
@@ -251,7 +251,7 @@ a:focus {
 
 .hero-p {
     font-size: 1.05rem;
-    color: rgba(255,255,255,0.5);
+    color: rgba(255,255,255,0.6);
     max-width: 520px;
     line-height: 1.7;
     margin-bottom: 2rem;
@@ -266,7 +266,7 @@ a:focus {
 .btn-primario {
     display: inline-block;
     background: #3dbfa0;
-    color: #ffffff;
+    color: #0a1929;
     font-size: 0.95rem;
     font-weight: 600;
     padding: 0.7rem 1.6rem;
@@ -277,8 +277,8 @@ a:focus {
 
 .btn-primario:hover,
 .btn-primario:focus {
-    background: #2a9f84;
-    color: #ffffff;
+    background: #52d0b2;
+    color: #0a1929;
 }
 
 .btn-secundario {
@@ -351,7 +351,7 @@ a:focus {
 
 .card p {
     font-size: 0.9rem;
-    color: rgba(255,255,255,0.45);
+    color: rgba(255,255,255,0.6);
     line-height: 1.6;
 }
 .painel-institucional {
@@ -392,7 +392,7 @@ a:focus {
 }
 
 .painel-historia p {
-    color: rgba(255,255,255,0.45);
+    color: rgba(255,255,255,0.6);
     font-size: 0.95rem;
     line-height: 1.7;
 }
@@ -411,7 +411,7 @@ a:focus {
 }
 
 .painel-mv-item.laranja {
-    border-left-color: rgba(232,120,26,0.5);
+    border-left-color: rgba(232,120,26,0.85);
 }
 
 .painel-mv-item h3 {
@@ -428,7 +428,7 @@ a:focus {
 }
 
 .painel-mv-item p {
-    color: rgba(255,255,255,0.45);
+    color: rgba(255,255,255,0.6);
     font-size: 0.95rem;
     line-height: 1.7;
 }
@@ -470,14 +470,14 @@ a:focus {
 .valor-num {
     font-size: 1.6rem;
     font-weight: 700;
-    color: rgba(232,120,26,0.5);
+    color: rgba(232,120,26,0.85);
     line-height: 1;
     flex-shrink: 0;
 }
 
 .valor-texto {
     font-size: 0.9rem;
-    color: rgba(255,255,255,0.45);
+    color: rgba(255,255,255,0.6);
     line-height: 1.6;
 }
 .secao-painel {
@@ -500,7 +500,7 @@ a:focus {
 }
 
 .secao-painel p {
-    color: rgba(255,255,255,0.45);
+    color: rgba(255,255,255,0.6);
     font-size: 0.95rem;
     line-height: 1.7;
 }
@@ -515,7 +515,7 @@ a:focus {
 }
 
 .secao-painel ul li {
-    color: rgba(255,255,255,0.45);
+    color: rgba(255,255,255,0.6);
     font-size: 0.95rem;
     padding-left: 1.2rem;
     position: relative;
@@ -556,7 +556,7 @@ a:focus {
 
 .lista-simples li,
 .lista-estrutura li {
-    color: rgba(255,255,255,0.45);
+    color: rgba(255,255,255,0.6);
     font-size: 0.95rem;
     padding-left: 1.2rem;
     position: relative;
@@ -588,7 +588,7 @@ a:focus {
 .imagem-destaque figcaption {
     margin-top: 0.4rem;
     font-size: 0.85rem;
-    color: rgba(255,255,255,0.25);
+    color: rgba(255,255,255,0.6);
 }
 
 
@@ -646,7 +646,7 @@ a:focus {
 
 .info-card-obs {
     font-size: 0.82rem;
-    color: rgba(255,255,255,0.3);
+    color: rgba(255,255,255,0.6);
     line-height: 1.5;
 }
 
@@ -698,7 +698,7 @@ a:focus {
 
 .perfil-descricao {
     font-size: 0.95rem;
-    color: rgba(255,255,255,0.45);
+    color: rgba(255,255,255,0.6);
     line-height: 1.7;
 }
 
@@ -764,7 +764,7 @@ a:focus {
 
 .canal-obs {
     font-size: 0.85rem;
-    color: rgba(255,255,255,0.35);
+    color: rgba(255,255,255,0.6);
     line-height: 1.5;
 }
 
@@ -797,7 +797,7 @@ a:focus {
 
 .servico-destaque p {
     font-size: 0.95rem;
-    color: rgba(255,255,255,0.45);
+    color: rgba(255,255,255,0.6);
     line-height: 1.7;
 }
 
@@ -863,7 +863,7 @@ a:focus {
     border: 0;
     border-radius: 6px;
     background-color: #3dbfa0;
-    color: #ffffff;
+    color: #0a1929;
     padding: 0.75rem 1.8rem;
     font: inherit;
     font-weight: 600;
@@ -874,12 +874,12 @@ a:focus {
 
 .formulario-contato button:hover,
 .formulario-contato button:focus {
-    background-color: #2a9f84;
+    background-color: #52d0b2;
 }
 
 .aviso {
     font-size: 0.88rem;
-    color: rgba(255,255,255,0.3);
+    color: rgba(255,255,255,0.6);
     margin-bottom: 0.5rem;
 }
 .modal {
@@ -929,7 +929,7 @@ address {
 }
 
 address p {
-    color: rgba(255,255,255,0.45);
+    color: rgba(255,255,255,0.6);
     font-size: 0.95rem;
     line-height: 1.8;
 }
@@ -980,7 +980,7 @@ address a {
 .rodape-copyright {
     margin-top: 0.4rem;
     font-size: 0.82rem;
-    color: rgba(255,255,255,0.2);
+    color: rgba(255,255,255,0.6);
 }
 
 
@@ -1036,11 +1036,13 @@ address a {
     }
     .logo-container { flex-shrink: 1; }
     .menu { flex-wrap: wrap; }
+    .hero-conteudo { padding-top: 12rem; }
+    .rodape { padding-bottom: 5rem; }
 }
 
 @media (max-width: 480px) {
     .hero-h1 { font-size: 1.5rem; }
-    .hero-conteudo { padding: 7rem 4% 3rem; }
+    .hero-conteudo { padding: 14rem 4% 3rem; }
     .nome-empresa a { font-size: 0.95rem; }
     .slogan { font-size: 0.8rem; }
     .logo-container img { width: 52px; }

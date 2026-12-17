@@ -6,7 +6,10 @@
     var modal = document.getElementById("modal-formulario");
     var botaoFechar = document.getElementById("fechar-modal");
 
+    var focoAnterior = null;
+
     function abrirModal(mensagem) {
+        focoAnterior = document.activeElement;
         document.getElementById("modal-texto").textContent = mensagem;
         modal.style.display = "flex";
         botaoFechar.focus();
@@ -14,6 +17,7 @@
 
     function fecharModal() {
         modal.style.display = "none";
+        if (focoAnterior) focoAnterior.focus();
     }
 
     botaoFechar.addEventListener("click", fecharModal);
@@ -23,7 +27,12 @@
     });
 
     document.addEventListener("keydown", function (evento) {
+        if (modal.style.display !== "flex") return;
         if (evento.key === "Escape") fecharModal();
+        if (evento.key === "Tab") {
+            evento.preventDefault();
+            botaoFechar.focus();
+        }
     });
 
     form.addEventListener("submit", function (evento) {

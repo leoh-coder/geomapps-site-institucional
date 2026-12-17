@@ -5,7 +5,7 @@ Projeto acadêmico de site institucional multi-página desenvolvido com HTML5, C
 ## Contexto
 Este projeto foi desenvolvido para uma empresa de mapeamento e regularização fundiária.
 
-Os dados pessoais foram retirados: o nome do proprietário, o telefone, o CNPJ e o e-mail das páginas são fictícios. O nome da empresa foi mantido.
+Os dados pessoais foram retirados: o nome do proprietário (o texto da home fala só em "responsável técnico"), o telefone, o CNPJ e o e-mail das páginas são fictícios. O nome da empresa foi mantido.
 
 ## Tecnologias Utilizadas
 - HTML5
